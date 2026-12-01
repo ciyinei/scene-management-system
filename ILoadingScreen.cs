@@ -8,5 +8,6 @@ namespace SceneManagement
         Task FadeIn(float duration);
         Task FadeOut(float duration);
         void SetProgress(float progress);
+        bool IsTransitioning { get; }
     }
 }
